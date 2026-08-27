@@ -112,6 +112,10 @@ research_whitepaper.docx
 
 ## Example Workflow
 
+The agent performs iterative web research using tool calling,
+analyzes the collected information, and generates a structured
+whitepaper.
+
 ```text
 User provides topic
         ↓
